@@ -662,7 +662,7 @@
         botao.textContent = "Salvando…";
         mostrarStatusPerfil("Salvando suas informações…", "info");
         try {
-            const resposta = await fetch("http://localhost:8080/usuarias/" + encodeURIComponent(usuario.id), {
+            const resposta = await fetch("https://rederosa-back-luiz.onrender.com/usuarias/" + encodeURIComponent(usuario.id), {
                 method: "PUT",
                 headers: { "Content-Type": "application/json" },
                 signal: controle.signal,
